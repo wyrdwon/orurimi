@@ -1,14 +1,13 @@
 # [WIP] Orurimi - a Runyankole Translator
 
-> EN -> RNK
+> EN -> RNK <!-- > EN <-> RNK ? -->
 
 ## Introduction
 
 Made specifically for Gen Z Ugandans who may struggle with acquiring their mother tongue (myself
-included), Orurimi aims to provide accurate translations for the [Nkore
-language](https://en.wikipedia.org/wiki/Nkore_language). Spoken in southwestern Uganda,
-Runyangole-Rukiga is of cultural and historical significance in Uganda, specifically for the
-Banyankole/Bahororo and Bakiga people.
+included), Orurimi aims to provide accurate translations for the [Nkore language][nkore-wiki].
+Spoken in southwestern Uganda, Runyangole-Rukiga is of cultural and historical significance in
+Uganda, specifically for the Banyankole/Bahororo and Bakiga people.
 
 <!-- Check it out at [placeholder](https://example.com) -->
 
@@ -28,7 +27,11 @@ Banyankole/Bahororo and Bakiga people.
 
 ## How to Use
 
-1. Clone the Repository: `git clone https://github.com/wyrdwon/orurimi.git`
-2. Navigate to the Project Directory: `cd orurimi`
-3. Install Dependencies: `uv init`
-4. Run: `uv run src/app.py`
+```bash
+git clone https://github.com/wyrdwon/orurimi.git
+cd orurimi
+uv init
+uv run src/app.py
+```
+
+[nkore-wiki]: https://en.wikipedia.org/wiki/Nkore_language
